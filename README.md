@@ -2,7 +2,7 @@
 
 ### 🔐 Cybersecurity | Aspiring Security Engineer
 
-I study Computer Science at Swinburne University of Technology Sarawak, specialising in Cybersecurity. I have hands-on experience in network analysis, web application testing, malware analysis, reverse engineering, and digital forensics.
+I study Computer Science, specialising in Cybersecurity. I have hands-on experience in network analysis, web application testing, malware analysis, reverse engineering, and digital forensics.
 
 ## 🛠️ Tools & Skills
 
